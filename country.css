@@ -1,0 +1,52 @@
+
+.country-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 70px 30px;
+}
+
+.country-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.country-card {
+    background-color: white;
+    border: 1px solid #e5eeec;
+    border-radius: 12px;
+    padding: 25px 20px;
+    text-align: center;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.country-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(21, 51, 75, 0.09);
+}
+
+.country-card h3 {
+    font-family: 'Manrope', sans-serif;
+    color: #15334b;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.country-card p {
+    color: #159c91;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .country-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 420px) {
+    .country-container {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,145 @@
+
+/* Scholarship Page */
+
+.scholarship-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 70px 30px;
+}
+
+/* Scholarship Heading */
+
+.scholarship-section .section-heading {
+    margin-bottom: 45px;
+}
+
+.scholarship-section .section-heading h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 38px;
+    color: #15334b;
+    margin-bottom: 15px;
+}
+
+.scholarship-section .section-heading p {
+    color: #687b8b;
+    font-size: 15px;
+}
+
+/* Scholarship Container */
+
+#scholarshipContainer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* Scholarship Card */
+
+.scholarship-card {
+    background-color: white;
+    border: 1px solid #e5eeec;
+    border-radius: 14px;
+    padding: 28px;
+    transition: 0.3s;
+}
+
+.scholarship-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(21, 51, 75, 0.09);
+}
+
+.scholarship-card h3 {
+    font-family: 'Manrope', sans-serif;
+    color: #15334b;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.scholarship-card p {
+    color: #687b8b;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+.scholarship-card a {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 11px 18px;
+    background-color: #159c91;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.scholarship-card a:hover {
+    background-color: #117d75;
+}
+
+/* No Scholarship Message */
+
+.no-scholarships {
+    grid-column: 1 / -1;
+    text-align: center;
+    background-color: white;
+    border-radius: 12px;
+    padding: 35px;
+    color: #687b8b;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+    #scholarshipContainer {
+        grid-template-columns: 1fr;
+    }
+
+    .scholarship-section .section-heading h1 {
+        font-size: 30px;
+    }
+}
+.scholarship-card strong {
+    color: #15334b;
+}
+
+.scholarship-card p {
+    margin-bottom: 12px;
+}
+
+.scholarship-status {
+    padding: 10px;
+    background-color: #fff4df;
+    border-radius: 6px;
+    color: #805b15;
+    font-size: 14px;
+}
+
+.scholarship-link {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 11px 18px;
+    background-color: #159c91;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.scholarship-link:hover {
+    background-color: #11786f;
+}
+
+.no-scholarships {
+    text-align: center;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+}
+
+.no-scholarships h3 {
+    color: #15334b;
+    margin-bottom: 10px;
+}
